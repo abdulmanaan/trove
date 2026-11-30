@@ -132,3 +132,31 @@ h3 {
     line-height: 24px;
   }
 }
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field-label {
+  font-size: 14px;
+  color: var(--grey-600);
+}
+
+.field-input {
+  height: 48px;
+  padding: 0 16px;
+  border: 1px solid var(--grey-200);
+  border-radius: 12px;
+  background: var(--white);
+  font: inherit;
+  size: 16px;
+  color: black;
+}
+
+.field-input:focus {
+  outline: none;
+  border-color: var(--orange-500);
+  box-shadow: 0 0 0 1px var(--orange-500);
+}

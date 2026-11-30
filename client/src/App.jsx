@@ -4,6 +4,7 @@ import Stats from "./components/Stats";
 import Problem from "./components/Problem";
 import Preview from "./components/Preview";
 import Features from "./components/Features";
+import Calculator from "./components/Calculator";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       <Problem />
       <Preview />
       <Features />
+      <Calculator />
     </>
   );
 }
