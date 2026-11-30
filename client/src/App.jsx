@@ -6,6 +6,7 @@ import Preview from "./components/Preview";
 import Features from "./components/Features";
 import Calculator from "./components/Calculator";
 import UseCases from "./components/useCases";
+import Faq from "./components/Faq";
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
       <Features />
       <Calculator />
       <UseCases />
+      <Faq />
     </>
   );
 }
