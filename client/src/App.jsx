@@ -7,6 +7,8 @@ import Features from "./components/Features";
 import Calculator from "./components/Calculator";
 import UseCases from "./components/useCases";
 import Faq from "./components/Faq";
+import Cta from "./components/Cta";
+import Footer from "./components/Footer";
 
 function App() {
   return (
@@ -20,6 +22,8 @@ function App() {
       <Calculator />
       <UseCases />
       <Faq />
+      <Cta />
+      <Footer />
     </>
   );
 }

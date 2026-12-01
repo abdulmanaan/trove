@@ -3,7 +3,10 @@
   align-items: center;
   justify-content: space-between;
   padding: 20px 80px;
-  position: relative;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--off-white);
 }
 
 .navbar-logo {
@@ -87,6 +90,7 @@
     padding: 24px 20px;
     background: var(--off-white);
     box-shadow: var(--shadow);
+    z-index: 10;
   }
 
   .mobile-menu a {

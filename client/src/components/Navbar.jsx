@@ -11,7 +11,7 @@ function Navbar() {
         Trove<span>.</span>
       </a>
       <nav className="navbar-links">
-        <a href="#">Features</a>
+        <a href="#features">Features</a>
         <a href="#">Pricing</a>
         <a href="#" className="navbar-dropdown">
           Resources
@@ -36,7 +36,7 @@ function Navbar() {
       </button>
       {isOpen && (
         <div className="mobile-menu">
-          <a href="#">Features</a>
+          <a href="#features">Features</a>
           <a href="#">Pricing</a>
           <a href="#">Resources</a>
           <a href="#">About</a>

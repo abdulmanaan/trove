@@ -6,7 +6,7 @@ function Preview() {
     <section className="preview">
       <div className="preview-header">
         <p className="section-label">INSIDE TROVE</p>
-        <h2 className="section-heading">Your home home on one screen.</h2>
+        <h2 className="section-heading">Your whole home on one screen.</h2>
         <p className="section-text">
           Every room, every item and your coverage, always up to date.
         </p>
