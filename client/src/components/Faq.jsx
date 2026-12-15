@@ -2,7 +2,7 @@ import { MinusCircleIcon, PlusCircleIcon } from "@phosphor-icons/react";
 import { useState } from "react";
 import "./Faq.css";
 
-const faqs = [
+const homeFaqs = [
   {
     question: "Is Trove free?",
     answer:
@@ -29,7 +29,7 @@ const faqs = [
   },
 ];
 
-function Faq() {
+function Faq({ items = homeFaqs }) {
   const [openIndex, setOpenIndex] = useState(0);
 
   return (
@@ -45,7 +45,7 @@ function Faq() {
         </a>
       </div>
       <div className="faq-list">
-        {faqs.map((faq, index) => {
+        {items.map((faq, index) => {
           const isOpen = openIndex === index;
 
           return (

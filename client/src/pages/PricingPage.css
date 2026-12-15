@@ -1,0 +1,116 @@
+.pricing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 56px;
+  padding: 64px 80px 120px;
+}
+
+.pricing-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+  max-width: 720px;
+}
+
+.pricing-plans {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  width: 100%;
+  max-width: 880px;
+}
+
+.plan {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px;
+  border: 2px solid transparent;
+}
+
+.plan-featured {
+  border-color: var(--orange-500);
+}
+
+.plan-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.plan-name {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  line-height: 36px;
+  font-weight: 700;
+}
+
+.plan-price {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 64px;
+  line-height: 64px;
+}
+
+.plan-price span {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 16px;
+  color: var(--grey-600);
+}
+
+.plan-text {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--grey-600);
+}
+
+.plan .btn {
+  width: 100%;
+}
+
+.plan-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-top: 1px solid var(--grey-200);
+  padding-top: 24px;
+}
+
+.plan-features li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.plan-features svg {
+  color: var(--orange-500);
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .pricing {
+    padding: 40px 20px 72px;
+    gap: 40px;
+  }
+
+  .pricing-plans {
+    grid-template-columns: 1fr;
+  }
+
+  .plan {
+    padding: 24px;
+  }
+
+  .plan-price {
+    font-size: 48px;
+    line-height: 48px;
+  }
+}

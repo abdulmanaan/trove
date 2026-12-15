@@ -75,6 +75,18 @@
   display: none;
 }
 
+.navbar-links a,
+.navbar-actions a,
+.mobile-menu a {
+  transition: color 0.2s;
+}
+
+.navbar-links a:hover,
+.navbar-actions a:hover,
+.mobile-menu a:hover {
+  color: var(--orange-500);
+}
+
 @media (max-width: 1024px) {
   .navbar {
     padding: 16px 20px;
