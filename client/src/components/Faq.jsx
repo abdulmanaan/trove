@@ -30,20 +30,29 @@ const homeFaqs = [
   },
 ];
 
-function Faq({ items = homeFaqs }) {
+function Faq({
+  items = homeFaqs,
+  label = "FAQ",
+  title = "Questions, answered.",
+  showContact = true,
+}) {
   const [openIndex, setOpenIndex] = useState(0);
 
   return (
     <section className="faq" id="faq">
       <div className="faq-header">
-        <p className="section-label">FAQ</p>
-        <h2 className="section-heading">Questions, answered.</h2>
-        <p className="faq-intro">
-          Still stuck? Write to us and a real person will reply.
-        </p>
-        <Link to="/contact" className="faq-contact">
-          Contact us
-        </Link>
+        <p className="section-label">{label}</p>
+        <h2 className="section-heading">{title}</h2>
+        {showContact && (
+          <>
+            <p className="faq-intro">
+              Still stuck? Write to us and a real person will reply.
+            </p>
+            <Link to="/contact" className="faq-contact">
+              Contact us
+            </Link>
+          </>
+        )}
       </div>
       <div className="faq-list">
         {items.map((faq, index) => {

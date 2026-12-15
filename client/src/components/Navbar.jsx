@@ -6,6 +6,7 @@ import "./Navbar.css";
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isDropdownOpen, setIsDropdownOpen] = useState(false);
 
   useEffect(() => {
     function handleScroll() {
@@ -30,9 +31,34 @@ function Navbar() {
       <nav className="navbar-links">
         <Link to="/features">Features</Link>
         <Link to="/pricing">Pricing</Link>
-        <Link to="/guides" className="navbar-dropdown">
-          Resources
-        </Link>
+        <div
+          className="navbar-dropdown-wrap"
+          onMouseEnter={() => setIsDropdownOpen(true)}
+          onMouseLeave={() => setIsDropdownOpen(false)}
+          onFocus={() => setIsDropdownOpen(true)}
+          onBlur={(e) => {
+            if (!e.currentTarget.contains(e.relatedTarget)) {
+              setIsDropdownOpen(false);
+            }
+          }}
+        >
+          <Link to="/guides" className="navbar-dropdown">
+            Resources
+            <CaretDownIcon weight="bold" size={16} />
+          </Link>
+          {isDropdownOpen && (
+            <div className="dropdown-menu">
+              <div className="dropdown-list">
+                <Link to="/guides" onClick={() => setIsDropdownOpen(false)}>
+                  Guides
+                </Link>
+                <Link to="/faq" onClick={() => setIsDropdownOpen(false)}>
+                  FAQ
+                </Link>
+              </div>
+            </div>
+          )}
+        </div>
         <a href="/about">About</a>
       </nav>
 
@@ -62,7 +88,10 @@ function Navbar() {
             Pricing
           </Link>
           <Link to="/guides" onClick={closeMenu}>
-            Resources
+            Guides
+          </Link>
+          <Link to="/faq" onClick={closeMenu}>
+            FAQ
           </Link>
           <a href="/about" onClick={closeMenu}>
             About

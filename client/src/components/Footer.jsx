@@ -14,7 +14,7 @@ const footerColumns = [
     title: "RESOURCES",
     links: [
       { label: "Guides", href: "/guides" },
-      { label: "FAQ", href: "/#faq" },
+      { label: "FAQ", href: "/faq" },
     ],
   },
   {
@@ -59,8 +59,8 @@ function Footer() {
       <div className="footer-bottom">
         <p>© {year} Trove. All rights reserved.</p>
         <div className="footer-legal">
-          <a href="#">Privacy</a>
-          <a href="#">Terms</a>
+          <Link to="/privacy">Privacy</Link>
+          <Link to="/terms">Terms</Link>
         </div>
       </div>
     </footer>
