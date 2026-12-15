@@ -6,7 +6,18 @@
   position: sticky;
   top: 0;
   z-index: 20;
-  background: var(--off-white);
+  background: transparent;
+  border-bottom: 1px solid transparent;
+  transition:
+    background 0.3s,
+    border-color 0.3s;
+}
+
+.navbar.is-scrolled {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom-color: var(--grey-200);
 }
 
 .navbar-logo {

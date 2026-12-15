@@ -1,19 +1,20 @@
 import "./Footer.css";
+import { Link } from "react-router";
 
 const footerColumns = [
   {
     title: "PRODUCT",
     links: [
-      { label: "Features", href: "#features" },
-      { label: "Pricing", href: "#" },
-      { label: "Coverage check", href: "#calculator" },
+      { label: "Features", href: "/#features" },
+      { label: "Pricing", href: "/pricing" },
+      { label: "Coverage check", href: "/#calculator" },
     ],
   },
   {
     title: "RESOURCES",
     links: [
       { label: "Guides", href: "#" },
-      { label: "FAQ", href: "#faq" },
+      { label: "FAQ", href: "/#faq" },
     ],
   },
   {
@@ -32,9 +33,10 @@ function Footer() {
     <footer className="footer">
       <div className="footer-top">
         <div className="footer-brand">
-          <a href="/" className="footer-logo">
+          <Link to="/" className="footer-logo">
             Trove<span>.</span>
-          </a>
+          </Link>
+
           <p>Your home, on record.</p>
         </div>
 
@@ -45,7 +47,7 @@ function Footer() {
               <ul>
                 {column.links.map((link) => (
                   <li key={link.label}>
-                    <a href={link.href}>{link.label}</a>
+                    <Link to={link.href}>{link.label}</Link>
                   </li>
                 ))}
               </ul>
