@@ -5,7 +5,7 @@ const footerColumns = [
   {
     title: "PRODUCT",
     links: [
-      { label: "Features", href: "/#features" },
+      { label: "Features", href: "/features" },
       { label: "Pricing", href: "/pricing" },
       { label: "Coverage check", href: "/#calculator" },
     ],

@@ -28,7 +28,7 @@ function Navbar() {
       </Link>
 
       <nav className="navbar-links">
-        <Link to="/#features">Features</Link>
+        <Link to="/features">Features</Link>
         <Link to="/pricing">Pricing</Link>
         <a href="#" className="navbar-dropdown">
           Resources
@@ -56,7 +56,7 @@ function Navbar() {
 
       {isOpen && (
         <div className="mobile-menu">
-          <Link to="/#features" onClick={closeMenu}>
+          <Link to="/features" onClick={closeMenu}>
             Features
           </Link>
           <Link to="/pricing" onClick={closeMenu}>

@@ -131,16 +131,17 @@ h3 {
   color: var(--orange-600);
 }
 
-@media (max-width: 600px) {
-  .section-heading {
-    font-size: 44px;
-    line-height: 44px;
-  }
+.page-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+  padding: 64px 80px 120px;
+}
 
-  .section-text {
-    font-size: 16px;
-    line-height: 24px;
-  }
+.page-header .section-text {
+  max-width: 640px;
 }
 
 .field {
@@ -178,4 +179,20 @@ h3 {
 
 .btn-dark:hover {
   opacity: 0.85;
+}
+
+@media (max-width: 600px) {
+  .page-header {
+    padding: 40px 20px 72px;
+  }
+
+  .section-heading {
+    font-size: 44px;
+    line-height: 44px;
+  }
+
+  .section-text {
+    font-size: 16px;
+    line-height: 24px;
+  }
 }
