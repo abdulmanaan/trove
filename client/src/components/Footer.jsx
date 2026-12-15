@@ -13,7 +13,7 @@ const footerColumns = [
   {
     title: "RESOURCES",
     links: [
-      { label: "Guides", href: "#" },
+      { label: "Guides", href: "/guides" },
       { label: "FAQ", href: "/#faq" },
     ],
   },

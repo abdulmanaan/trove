@@ -30,10 +30,9 @@ function Navbar() {
       <nav className="navbar-links">
         <Link to="/features">Features</Link>
         <Link to="/pricing">Pricing</Link>
-        <a href="#" className="navbar-dropdown">
+        <Link to="/guides" className="navbar-dropdown">
           Resources
-          <CaretDownIcon weight="bold" size={16} />
-        </a>
+        </Link>
         <a href="/about">About</a>
       </nav>
 
@@ -62,9 +61,9 @@ function Navbar() {
           <Link to="/pricing" onClick={closeMenu}>
             Pricing
           </Link>
-          <a href="#" onClick={closeMenu}>
+          <Link to="/guides" onClick={closeMenu}>
             Resources
-          </a>
+          </Link>
           <a href="/about" onClick={closeMenu}>
             About
           </a>

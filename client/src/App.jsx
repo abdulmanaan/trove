@@ -8,6 +8,8 @@ import NotFoundPage from "./pages/NotFoundPage";
 import FeaturesPage from "./pages/FeaturesPage";
 import AboutPage from "./pages/AboutPage";
 import ContactPage from "./pages/ContactPage";
+import GuidesPage from "./pages/GuidesPage";
+import GuideArticlePage from "./pages/GuideArticlePage";
 
 function App() {
   return (
@@ -20,6 +22,8 @@ function App() {
         <Route path="/pricing" element={<PricingPage />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/contact" element={<ContactPage />} />
+        <Route path="/guides" element={<GuidesPage />} />
+        <Route path="/guides/:slug" element={<GuideArticlePage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
       <Footer />
