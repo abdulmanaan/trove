@@ -181,6 +181,13 @@ h3 {
   opacity: 0.85;
 }
 
+.field-textarea {
+  height: auto;
+  min-height: 140px;
+  padding: 12px 16px;
+  resize: vertical;
+}
+
 @media (max-width: 600px) {
   .page-header {
     padding: 40px 20px 72px;

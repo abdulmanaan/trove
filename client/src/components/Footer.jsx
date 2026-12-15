@@ -20,8 +20,8 @@ const footerColumns = [
   {
     title: "COMPANY",
     links: [
-      { label: "About", href: "#" },
-      { label: "Contact", href: "#" },
+      { label: "About", href: "/about" },
+      { label: "Contact", href: "/contact" },
     ],
   },
 ];

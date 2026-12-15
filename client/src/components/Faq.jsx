@@ -1,5 +1,6 @@
 import { MinusCircleIcon, PlusCircleIcon } from "@phosphor-icons/react";
 import { useState } from "react";
+import { Link } from "react-router";
 import "./Faq.css";
 
 const homeFaqs = [
@@ -40,9 +41,9 @@ function Faq({ items = homeFaqs }) {
         <p className="faq-intro">
           Still stuck? Write to us and a real person will reply.
         </p>
-        <a href="#" className="faq-contact">
+        <Link to="/contact" className="faq-contact">
           Contact us
-        </a>
+        </Link>
       </div>
       <div className="faq-list">
         {items.map((faq, index) => {

@@ -34,7 +34,7 @@ function Navbar() {
           Resources
           <CaretDownIcon weight="bold" size={16} />
         </a>
-        <a href="#">About</a>
+        <a href="/about">About</a>
       </nav>
 
       <div className="navbar-actions">
@@ -65,7 +65,7 @@ function Navbar() {
           <a href="#" onClick={closeMenu}>
             Resources
           </a>
-          <a href="#" onClick={closeMenu}>
+          <a href="/about" onClick={closeMenu}>
             About
           </a>
           <a href="#" onClick={closeMenu}>

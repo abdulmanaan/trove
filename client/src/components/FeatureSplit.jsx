@@ -5,7 +5,7 @@ function FeatureSplit({
   label,
   title,
   text,
-  points,
+  points = [],
   reverse = false,
   children,
 }) {
@@ -15,14 +15,16 @@ function FeatureSplit({
         <p className="section-label">{label}</p>
         <h2 className="section-heading">{title}</h2>
         <p className="section-text">{text}</p>
-        <ul className="split-points">
-          {points.map((point) => (
-            <li key={point}>
-              <CheckIcon size={20} weight="bold" />
-              {point}
-            </li>
-          ))}
-        </ul>
+        {points.length > 0 && (
+          <ul className="split-points">
+            {points.map((point) => (
+              <li key={point}>
+                <CheckIcon size={20} weight="bold" />
+                {point}
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
       <div className="split-visual" aria-hidden="true">
         {children}
